@@ -11,8 +11,8 @@ In het kort gaan alle STEP- en DIR-signalen vanaf de Arduino met stekkertjes naa
 
 In een prototype heb ik hall sensors en magneten onder de wijzers gebruikt om daarmee een homing mechanisme te creëren. Deze bleken echter niet precies genoeg. Daarnaast vind ik het geen ramp om na een stroomstoring de wijzers zelf weer even goed te zetten. 
 
-De wijzers heb ik laten 3D-printen omdat ik zelf geen printer heb. De drivers kunnen de wijzers geruisloos laten draaien. Toch lukte het me niet om iedere klok volledig stil te krijgen. Mogelijk door wat speling in de tandwielen van de steppers of wrijving met tussen de wijzers en behuizing.
-Ik heb uiteindelijk 3 klokken gebouwd. De derde kon ik in ongeveer 5 uur compleet afbouwen, dus dat valt mee. Over de ontwikkeltijd moeten we het dan niet hebben 😉 
+De wijzers heb ik laten 3D-printen omdat ik zelf geen printer heb. De drivers kunnen de wijzers geruisloos laten draaien. Toch lukte het me niet om iedere klok volledig stil te krijgen. Mogelijk door wat speling in de tandwielen van de steppers of wrijving tussen de wijzers onderling en/of behuizing.
+Ik heb uiteindelijk 3 klokken gebouwd. De derde kon ik in ongeveer 5 uur compleet afbouwen, dus dat valt erg mee. Over de ontwikkeltijd moeten we het dan niet hebben 😉 
 
 ![Hardware](https://github.com/user-attachments/assets/1ddd2154-151e-48e7-8836-fd6395014342)
 
