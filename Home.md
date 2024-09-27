@@ -1,3 +1,3 @@
 Hierbij deel ik het maakproces van mijn Clockception. Deze heb ik inmiddels een jaar geleden gebouwd, maar waar ik in totaal ook wel een paar jaar mee bezig ben geweest. Ik heb deze gebaseerd op een ClockClock 9, maar wel met het doel om het geheel betaalbaar te houden zonder af te doen aan de kwaliteit . De clockception is een kunstige vorm van een klok, die bestaat uit 9 kleine klokjes. De meeste tijd vormen de buitenste wijzers een kader en het middelste klokje de tijd, maar iedere minuut wordt er een bepaalde animatie weergegeven waarin alle wijzers onafhankelijk van elkaar kunnen draaien. Ik zal eerst een boodschappenlijst opnemen, vervolgens toelichting op de hardware en software.
 
-![](https://github.com/sloetr/clockception/blob/main/wiki/Front.jpg)
+![](https://github.com/sloetr/clockception/blob/main/wiki/Front.jpg?raw=true)
