@@ -1,5 +1,5 @@
 Boodschappenlijst:
-* Voorplaat (berkenfineer van Snijlab), 45cm doorsnede
+* Voorplaat (eikenfineer van Snijlab), 45cm doorsnede
 * Behuizing achterzijde (berkenfineer van Snijlab)
 * Positioneringsplaat voor de motoren in de behuizing (mdf van Snijlab)
 * Arduino Mega mini
