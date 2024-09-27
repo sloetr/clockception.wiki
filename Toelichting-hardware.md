@@ -13,3 +13,7 @@ In een prototype heb ik hall sensors en magneten onder de wijzers gebruikt om da
 
 De wijzers heb ik laten 3D-printen omdat ik zelf geen printer heb. De drivers kunnen de wijzers geruisloos laten draaien. Toch lukte het me niet om iedere klok volledig stil te krijgen. Mogelijk door wat speling in de tandwielen van de steppers of wrijving met tussen de wijzers en behuizing.
 Ik heb uiteindelijk 3 klokken gebouwd. De derde kon ik in ongeveer 5 uur compleet afbouwen, dus dat valt mee. Over de ontwikkeltijd moeten we het dan niet hebben 😉 
+
+![Hardware](https://github.com/user-attachments/assets/1ddd2154-151e-48e7-8836-fd6395014342)
+
+
