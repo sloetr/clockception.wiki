@@ -1,4 +1,4 @@
-Voor een prototype had ik de voorplaat zelf rond uitgezaagd en de 9 gaten in geboord. Maar dit bleek net niet precies genoeg, dus laten lasersnijden is dan toch mooier en makkelijker. De positioneringsplaat voor de motoren zorgt dat alle steppers op juiste plek passen blijven zitten. 
+Voor een prototype had ik de voorplaat zelf rond uitgezaagd en er 9 gaten in geboord, maar dit bleek net niet precies genoeg, dus laten lasersnijden is dan toch mooier en makkelijker. De positioneringsplaat voor de motoren zorgt dat alle steppers op juiste plek passen blijven zitten. 
 
 De BKA30D-r5c steppers zijn het goedkoopst (rond de €4 via Ali). Let wel op dat je de c-versie koopt, want zonder die c heeft hij waarschijnlijk een eindstop en kan hij dus minder dan 360 graden draaien. 
 
